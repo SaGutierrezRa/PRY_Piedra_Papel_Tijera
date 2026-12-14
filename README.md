@@ -111,6 +111,6 @@ También me quedo con que la tecnología depende de cómo la usemos. Bien usada,
 
 En el video muestro el juego funcionando en la consola y explico el código:
 
-- **Video:** [Ver el video demostrativo](PEGAR_AQUI_EL_LINK_DEL_VIDEO)
+- **Video:** [Ver el video demostrativo](https://mailinternacionaledu-my.sharepoint.com/:v:/r/personal/sagutierrezra_uide_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fsagutierrezra_uide_edu_ec%2FDocuments%2FVideos%20Semestre%201%2FProgramaci%C3%B3n%2FGrabaci%C3%B3n%20de%20pantalla%202026-12-06%20232719.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQqCUg9V1oF7Ro6IG5k2TiK7EgUB9xibEXcDM6ZP60GHzJfd-g)
 
 También está en la carpeta `videos` del repositorio.
